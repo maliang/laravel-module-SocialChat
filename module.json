@@ -1,0 +1,24 @@
+{
+    "name": "SocialChat",
+    "alias": "socialchat",
+    "description": "QQ-like instant messaging system with friends and groups",
+    "keywords": ["social", "chat", "friends", "groups", "messaging"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "RealtimeMsg"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\SocialChat\\Providers\\SocialChatServiceProvider",
+        "Modules\\SocialChat\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
